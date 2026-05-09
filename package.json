@@ -1,0 +1,15 @@
+{
+  "name": "hls-proxy",
+  "version": "1.0.0",
+  "description": "HLS Proxy for Vercel",
+  "main": "api/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node local-server.js",
+    "dev": "node local-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "serverless-http": "^4.0.0"
+  }
+}
